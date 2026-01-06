@@ -1,19 +1,20 @@
-# Research Repository: Human-AI Loop & Biomechanics
+# Antigravity FEniCS Environment
 
-This repository contains two distinct research components:
+This repository hosts a High-Performance Computing (HPC) environment for **FEniCSx**, designed to run on **GitHub Codespaces** or **Google Colab**.
 
-## 1. 🐎 [Horse Gait Analysis System](./horse_gait_analysis)
-**Location**: `horse_gait_analysis/`
-The original codebase for the Equine Biomechanics project.
-*   **Key Files**: `Step1` through `Step5` analysis pipeline.
-*   **Data**: Processing treadmill speed, gait signals, and info.
-*   **Diagrams**: Biomechanical checkpoints and hybrid model architectures.
+## 🚀 How to Launch
 
-## 2. 🧲 [FEniCS Finite Element Environment](./fenics_env)
-**Location**: `fenics_env/`
-A high-performance computing (HPC) environment for solving PDEs using FEniCSx.
-*   **Usage**: Designed to run via **GitHub Codespaces** or **Google Colab**.
-*   **Goal**: Provides a robust, Linux-based solver stack (MPI + PETSc) accessible from Windows.
+### Option 1: GitHub Codespaces (Recommended)
+1.  Click the version **Code** button above.
+2.  Select **Codespaces**.
+3.  Click **Create codespace on main**.
+4.  Once loaded, run: `python verify_fenics.py`
 
----
-*Maintained by the Antigravity Agent.*
+### Option 2: Google Colab
+1.  Open `setup_fenics.ipynb` in Google Colab.
+2.  Run the cells to install the solver.
+
+## 📂 Contents
+*   `.devcontainer/`: Configuration for the Linux Supercomputer image (`dolfinx/lab`).
+*   `verify_fenics.py`: Test script with Poisson solver.
+*   `setup_fenics.ipynb`: Bridge for Google Drive users.
