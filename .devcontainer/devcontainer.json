@@ -1,0 +1,17 @@
+{
+    "name": "FEniCSx Antigravity Env",
+    "image": "dolfinx/lab:latest",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python",
+                "ms-toolsai.jupyter"
+            ]
+        }
+    },
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:2": {}
+    },
+    "postCreateCommand": "pip install matplotlib pyvista && echo 'FEniCS Environment Ready!'",
+    "remoteUser": "root"
+}
